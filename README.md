@@ -23,7 +23,36 @@ Try this [online demo](http://libcom.ustcnewly.com/) for image composition (obje
  
 <img src='examples/example_dataset.jpg' align="center" width=70%>
 
-You can download the full DESOBAv2 Dataset from [[Baidu_Cloud]](https://pan.baidu.com/s/1Ghy9FzAJslZtdaynYbbLrQ?pwd=m8qb) or  [[Dropbox]](https://www.dropbox.com/scl/fo/f71dg98aszqxtn2qs3l1c/ALS7dpAe3dBPbYbRaq10mnY?rlkey=6cm1vcma91yn06ziy3v4cxzxg&st=73ui9b1n&dl=0). We release two versions: the full-resolution version and 256x256 version. 
+We provide two versions: the full-resolution version and the 512-resolution version. The full-resolution version is available on: [[Baidu_Cloud]](https://pan.baidu.com/s/1DyZ2dXKwColI1uCxErKgiw?pwd=7avb) (access code:  7avb) or [[Dropbox]](https://www.dropbox.com/scl/fi/k6k1j0g8cf4e19mb4hra7/DESOBAv2.zip?rlkey=vryqsnm89ot5cmgnpmwznc0zg&st=1wqgt6q5&dl=0). The 512-resolution version is available on: [[Baidu_Cloud]](https://pan.baidu.com/s/1jV-E2MNg0Qt7zQJdrCpQSQ?pwd=dx3k) (access code: dx3k) or [[Dropbox]](https://www.dropbox.com/scl/fi/h69omehafcdxgcrnb465n/DESOBAv2_512.zip?rlkey=b6ul5ok8a820xyemvyh13gmfc&st=s5tl2ek3&dl=0). We also provide the training-test split. Each version has the following file structure:
+
+```
+  ├── background_object_masks:
+       ├── 1_0.jpg
+       ├── 1_1.jpg
+       ├── ……
+  ├── background_shadow_masks:
+       ├── 1_0.jpg
+       ├── 1_1.jpg
+       ├── ……
+  ├── object_masks:
+       ├── 1_0.jpg
+       ├── 1_1.jpg
+       ├── ……
+  ├── shadow_masks:
+       ├── 1_0.jpg
+       ├── 1_1.jpg
+       ├── ……
+  ├── shadowfree_imgs
+       ├── 1_0.jpg
+       ├── 1_1.jpg
+       ├── ……
+  ├── shadow_imgs:
+       ├── 1_0.jpg
+       ├── 1_1.jpg
+       ├── ……
+  ├── TrainLabel.txt
+  └── TestLabel.txt
+  ```
 
 We also release 22469 unused shadow images  [[Baidu_Cloud]](https://pan.baidu.com/s/1utQKoxfHxsPMWJuVDcMZEw?pwd=gtgr) or
  [[Dropbox]](https://www.dropbox.com/scl/fi/2owfc5ldmc4jagjl2x4dl/unused_images.rar?rlkey=gviewtvfktyc1y00d0fv7inx8&st=wvdriebx&dl=0), in case that you want to extend DESOBAv2 dataset. 
