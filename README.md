@@ -54,7 +54,9 @@ We provide two versions: the full-resolution version and the 512-resolution vers
   └── TestLabel.txt
   ```
 
-We also release 22469 unused shadow images  [[Baidu_Cloud]](https://pan.baidu.com/s/1utQKoxfHxsPMWJuVDcMZEw?pwd=gtgr) or
+Note that the image quality of shadow_imgs and shadowfree_imgs is compromised due to the side effect of image inpainting methods used at that time. Besides, the original shadow images are unfortunately lost. To compensate such loss, we rely on GPT-Image-2 to restore 21,569 shadow_imgs  [[Baidu_Cloud]](https://pan.baidu.com/s/1g5NRBJAHbG7kRpe8p6LNcw?pwd=i73h) or [[Dropbox]](https://www.dropbox.com/scl/fi/pvdz5r41px7b5s21tt1xe/shadow_imgs_restored.zip?rlkey=v8k9zw95a9f0j23v7lhj0mrqk&st=m4zntmf5&dl=0) to facilitate future shadow research in need of high-quality shadow images. 
+
+We also release 22,469 unused shadow images  [[Baidu_Cloud]](https://pan.baidu.com/s/1utQKoxfHxsPMWJuVDcMZEw?pwd=gtgr) or
  [[Dropbox]](https://www.dropbox.com/scl/fi/2owfc5ldmc4jagjl2x4dl/unused_images.rar?rlkey=gviewtvfktyc1y00d0fv7inx8&st=wvdriebx&dl=0), in case that you want to extend DESOBAv2 dataset. 
 
 ## Our SGDiffusion
